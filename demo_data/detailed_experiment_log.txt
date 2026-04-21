@@ -1,0 +1,34 @@
+EXPERIMENTAL PROTOCOL SUMMARY: HIGH-TEMPERATURE STRESS RESPONSE
+Project Code: RADIANT-SHIELD-09
+Principal Investigator: Akhil Devarasetty
+Assistant: Sarah Jenkins
+Facility: National Laboratory - Sector 402, Vault 12
+
+I. OBSERVATION LOG - APRIL 19, 2026
+The morning shift began with standard baseline monitoring. Sarah Jenkins initiated 
+the calibration of SN-A1 and SN-A2 at 08:30. Baseline readings were stable at 
+22.2°C with background radiation levels holding at 0.010 mSv.
+
+II. ANOMALY EVENT REPORT
+At 14:00, I (Akhil) took over the primary console monitoring. Within five minutes, 
+the SN-A1 node indicated a rapid thermal excursion. The temperature rose from 
+28.4°C to a critical peak of 58.7°C at exactly 14:12. 
+
+Concurrently, radiation levels spiked to 0.145 mSv. This exceeded the 
+safety threshold for Vault 12, forcing a manual override of the primary 
+coolant valve. The pressure in the chamber dropped to 1010.2 hPa during this 
+event, likely due to the rapid gas expansion.
+
+III. MITIGATION & RESOLUTION
+The automated cooling system (ACS-04) stabilized the environment by 15:00, 
+returning the temperature to 30.5°C. Sarah Jenkins performed a secondary 
+sweep of Sector 402 to check for physical degradation of the shielding. No 
+structural leaks were found, though the USR-9921-X badge recorded a total 
+daily dose of 0.22 mSv, which is within the daily limit.
+
+IV. PRIVACY CLASSIFICATION
+This document is classified under 'Internal-Only'. Before sharing with the 
+Worldwide AI for Science Fellowship partners, all references to Sarah Jenkins, 
+Akhil Devarasetty, and the specific Sector 402 location must be abstracted. 
+Numeric values must be synchronized with the synthetic dataset output to ensure 
+methodological consistency.
